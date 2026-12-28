@@ -1,0 +1,15 @@
+[
+  {"question": "How many days do customers have to request a full refund?", "document": "refund-policy.md", "expect": "30 days"},
+  {"question": "When will an approved refund reach the original payment method?", "document": "refund-policy.md", "expect": "5 business days"},
+  {"question": "What fee applies when an annual subscription is cancelled later?", "document": "refund-policy.md", "expect": "10 percent"},
+  {"question": "How is customer data encrypted at rest?", "document": "security.md", "expect": "AES-256"},
+  {"question": "Which plan includes SAML single sign-on?", "document": "security.md", "expect": "Business plan"},
+  {"question": "How long are audit logs kept?", "document": "security.md", "expect": "12 months"},
+  {"question": "How long do deleted workspaces stay in backups?", "document": "security.md", "expect": "35 days"},
+  {"question": "What is the row limit for CSV imports of contacts?", "document": "onboarding.md", "expect": "50,000"},
+  {"question": "Who can change billing details?", "document": "onboarding.md", "expect": "Owner"},
+  {"question": "What are the support hours?", "document": "onboarding.md", "expect": "9am to 6pm"},
+  {"question": "Does the product integrate with Salesforce opportunities?", "document": null, "expect": null},
+  {"question": "What is the parental leave allowance for employees?", "document": null, "expect": null},
+  {"question": "Who won the football world cup in 2018?", "document": null, "expect": null}
+]
